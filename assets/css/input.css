@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ivory font-sans text-charcoal antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-4 outline-gold; }
+  [x-cloak] { display: none !important; }
+}
+
+@layer components {
+  .btn-primary { @apply inline-flex min-h-12 items-center justify-center rounded-sm bg-forest px-7 py-3 text-sm font-bold text-white transition duration-200 hover:bg-charcoal focus-visible:ring-2 focus-visible:ring-gold; }
+  .btn-secondary { @apply inline-flex min-h-12 items-center justify-center rounded-sm border border-forest px-7 py-3 text-sm font-bold text-forest transition duration-200 hover:bg-forest hover:text-white; }
+  .btn-gold { @apply inline-flex min-h-12 items-center justify-center rounded-sm bg-gold px-7 py-3 text-sm font-bold text-charcoal transition duration-200 hover:bg-white; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.24em] text-gold; }
+  .section-shell { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-12; }
+  .section-pad { @apply py-16 md:py-24; }
+  .display-title { @apply font-serif text-4xl font-semibold leading-[1.08] text-forest md:text-6xl; }
+  .page-title { @apply font-serif text-5xl font-semibold leading-[1.05] text-forest md:text-7xl; }
+  .nav-link { @apply relative py-3 text-sm font-semibold text-charcoal transition hover:text-forest; }
+  .nav-link.active { @apply text-forest after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-full after:bg-gold; }
+  .icon-wrap { @apply flex h-11 w-11 items-center justify-center rounded-full border border-gold/60 text-forest; }
+  .input { @apply min-h-12 w-full rounded-sm border border-charcoal/20 bg-white px-4 py-3 text-base text-charcoal placeholder:text-charcoal/50 focus:border-forest focus:outline-none focus:ring-2 focus:ring-gold/40; }
+  .label { @apply mb-2 block text-sm font-bold text-charcoal; }
+  .error { @apply mt-1 text-sm font-semibold text-red-700; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

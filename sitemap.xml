@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://[CLIENT-DOMAIN]/</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/about.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/services.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/adult-family-home.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/assisted-living.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/our-home.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/care-team.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/gallery.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/faqs.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/contact.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/request-tour.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/privacy-policy.html</loc></url>
+  <url><loc>https://[CLIENT-DOMAIN]/pages/accessibility.html</loc></url>
+</urlset>
